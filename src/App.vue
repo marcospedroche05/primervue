@@ -1,17 +1,14 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <MenuComponentVue />
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import MenuComponentVue from "./components/MenuComponent.vue";
 
 export default {
-  name: 'App',
-  components: {
-    HelloWorld
-  }
-}
+  name: "App",
+  components: { MenuComponentVue },
+};
 </script>
 
 <style>
